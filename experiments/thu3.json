@@ -1,0 +1,14 @@
+{
+  "note": "Thêm lật ngang vào thu2 vì xe và người ở hai bên đường đối xứng, kỳ vọng tăng recall.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

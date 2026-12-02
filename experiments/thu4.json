@@ -1,0 +1,14 @@
+{
+  "note": "Chỉ lấy ảnh mô phỏng ban ngày có ít nhất một xe để giống ảnh thật hơn, kỳ vọng AP50 car tăng.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "min_car": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,82 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm mosaic vào thu3 để model thấy nhiều vật nhỏ và bối cảnh trộn thật với mô phỏng, kỳ vọng tăng recall xe nhỏ.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 967,
+  "labels": "961580631aaa",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 35,
+        "tp": 18,
+        "fp": 4,
+        "ap50": 61.7,
+        "recall": 51.4,
+        "precision": 81.8
+      },
+      "car": {
+        "support": 108,
+        "tp": 66,
+        "fp": 14,
+        "ap50": 67.9,
+        "recall": 61.1,
+        "precision": 82.5
+      },
+      "all": {
+        "support": 143,
+        "tp": 84,
+        "fp": 18,
+        "ap50": 64.8,
+        "recall": 58.7,
+        "precision": 82.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

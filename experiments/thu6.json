@@ -1,0 +1,19 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 4,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Dán thêm xe và người cắt từ simulator cỡ nhỏ vào ảnh thật, vì test có nhiều xe nhỏ ở xa bị bỏ sót."
+}

@@ -1,0 +1,15 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Thêm mosaic vào thu3 để model thấy nhiều vật nhỏ và bối cảnh trộn thật với mô phỏng, kỳ vọng tăng recall xe nhỏ."
+}

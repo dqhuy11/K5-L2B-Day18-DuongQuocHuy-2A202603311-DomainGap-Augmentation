@@ -1,0 +1,86 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dán thêm xe và người cắt từ simulator cỡ nhỏ vào ảnh thật, vì test có nhiều xe nhỏ ở xa bị bỏ sót.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 4,
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "cpu",
+  "train_seconds": 976,
+  "labels": "961580631aaa",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 35,
+        "tp": 16,
+        "fp": 5,
+        "ap50": 58.9,
+        "recall": 45.7,
+        "precision": 76.2
+      },
+      "car": {
+        "support": 108,
+        "tp": 61,
+        "fp": 25,
+        "ap50": 66.1,
+        "recall": 56.5,
+        "precision": 70.9
+      },
+      "all": {
+        "support": 143,
+        "tp": 77,
+        "fp": 30,
+        "ap50": 62.5,
+        "recall": 53.8,
+        "precision": 72.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 96.0,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 98.0,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
